@@ -29,6 +29,7 @@ sudo apt upgrade
 ## Últimas atualizações
 
 <!-- UPDATES:START -->
+- `2026-11-28` — fix: script de atualização do README e branches do workflow
 - `2026-11-28` — docs: README completo e atualização automática das últimas mudanças
 - `2026-05-25` — Add commands for creating files and updating packages
 - `2026-05-25` — Enhance README with Linux commands and sections
