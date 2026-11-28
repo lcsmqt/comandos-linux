@@ -25,3 +25,10 @@ chmod +x script.sh
 sudo apt update
 
 sudo apt upgrade
+
+## Últimas atualizações
+
+<!-- UPDATES:START -->
+<!-- UPDATES:END -->
+
+_Esta lista é atualizada automaticamente a cada push na branch principal._
